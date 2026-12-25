@@ -65,7 +65,7 @@ In my current work on converting food waste to volatile fatty acids (VFAs), I de
 
 **Related Publications**
 
-- **Han, S.** and Ierapetritou, M. (2027). A surrogate-driven optimization framework for volatile fatty acid (VFA) production and recovery from food waste. *Bioresource Technology* (Accepted).
+- **Han, S.** and Ierapetritou, M. (2027). [A surrogate-driven optimization framework for volatile fatty acid production and recovery from food waste](https://doi.org/10.1016/j.biortech.2026.136551). *Bioresource Technology* (Accepted). 
 - **Han, S.**, Kim, S., Kim, Y. T., Kwak, G., and Kim, J. (2019). [Optimization-based assessment framework for carbon utilization strategies: Energy production from coke oven gas](https://doi.org/10.1016/j.enconman.2019.03.007). *Energy Conversion and Management*, 187, 1–14.
 
 
@@ -86,7 +86,7 @@ My current work extends this approach to U.S. sustainable aviation fuel (SAF), i
 
 ### Journal Articles
 
-- **Han, S.** and Ierapetritou, M. (2027). A surrogate-driven optimization framework for volatile fatty acid (VFA) production and recovery from food waste. *Bioresource Technology* (Accepted).
+- **Han, S.** and Ierapetritou, M. (2027). [A surrogate-driven optimization framework for volatile fatty acid production and recovery from food waste](https://doi.org/10.1016/j.biortech.2026.136551). *Bioresource Technology* (Accepted).
 
 - **Han, S.** and Ierapetritou, M. (2027). [A national-scale optimization framework for sustainable aviation fuel deployment in the United States](https://doi.org/10.1016/j.compchemeng.2026.109996). *Computers & Chemical Engineering*, 217, 109996. (Accepted)
 
